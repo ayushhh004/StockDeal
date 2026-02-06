@@ -153,15 +153,6 @@ const Home = () => {
                   className="w-full h-full object-cover"
                 />
               </div>
-              <div className="absolute -bottom-6 -left-6 bg-emerald-500 text-white p-6 rounded-sm shadow-lg">
-                <div className="flex items-center space-x-3">
-                  <TrendingUp size={32} />
-                  <div>
-                    <div className="text-2xl font-bold">100+</div>
-                    <div className="text-sm opacity-90">Active Traders</div>
-                  </div>
-                </div>
-              </div>
             </div>
           </div>
         </div>
