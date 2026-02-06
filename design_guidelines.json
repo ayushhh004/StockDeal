@@ -1,0 +1,153 @@
+{
+  "design_system": {
+    "typography": {
+      "font_family": {
+        "heading": "Merriweather, serif",
+        "body": "Manrope, sans-serif",
+        "mono": "JetBrains Mono, monospace"
+      },
+      "scale": {
+        "h1": "text-4xl md:text-6xl font-bold tracking-tight leading-tight",
+        "h2": "text-3xl md:text-5xl font-bold tracking-tight",
+        "h3": "text-2xl md:text-3xl font-semibold",
+        "body_lg": "text-lg md:text-xl leading-relaxed",
+        "body_base": "text-base leading-relaxed text-slate-600",
+        "caption": "text-sm font-medium tracking-wider uppercase text-slate-500"
+      }
+    },
+    "colors": {
+      "theme": "light",
+      "palette": {
+        "primary": {
+          "DEFAULT": "#0f172a",
+          "foreground": "#ffffff",
+          "description": "Deep Navy - Trust & Authority"
+        },
+        "secondary": {
+          "DEFAULT": "#10b981",
+          "foreground": "#ffffff",
+          "description": "Emerald Green - Growth & Wealth"
+        },
+        "accent": {
+          "DEFAULT": "#3b82f6",
+          "foreground": "#ffffff",
+          "description": "Corporate Blue - Technology & Clarity"
+        },
+        "background": {
+          "DEFAULT": "#ffffff",
+          "subtle": "#f8fafc",
+          "paper": "#ffffff"
+        },
+        "text": {
+          "primary": "#0f172a",
+          "secondary": "#475569",
+          "muted": "#94a3b8"
+        }
+      }
+    },
+    "spacing": {
+      "container_padding": "px-6 md:px-12 lg:px-24",
+      "section_spacing": "py-20 md:py-32",
+      "element_spacing": "space-y-6"
+    },
+    "visual_enhancers": {
+      "border_radius": "rounded-none md:rounded-sm",
+      "shadows": "shadow-[0_1px_2px_rgba(0,0,0,0.05)] hover:shadow-[0_4px_12px_rgba(0,0,0,0.1)] transition-shadow duration-300",
+      "glassmorphism": "bg-white/80 backdrop-blur-md border border-slate-200/50",
+      "gradients": "bg-gradient-to-br from-slate-50 to-slate-100"
+    }
+  },
+  "layout_strategy": {
+    "type": "Single Scrolling Page",
+    "sections": [
+      {
+        "name": "Hero",
+        "type": "Split Screen",
+        "content": {
+          "left": "Value Proposition + CTA",
+          "right": "Visual (Abstract Graph or Office)"
+        },
+        "style": "bg-slate-50"
+      },
+      {
+        "name": "Services",
+        "type": "Bento Grid (Mode B)",
+        "grid_config": "grid-cols-1 md:grid-cols-3 gap-6",
+        "style": "bg-white"
+      },
+      {
+        "name": "About",
+        "type": "Editorial Layout",
+        "style": "bg-slate-900 text-white (Inverted Section for Contrast)"
+      },
+      {
+        "name": "Contact",
+        "type": "Simple Form + Info",
+        "style": "bg-slate-50"
+      }
+    ]
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-slate-900 text-white hover:bg-slate-800 rounded-sm px-8 py-3 font-medium transition-all",
+      "secondary": "bg-white text-slate-900 border border-slate-200 hover:bg-slate-50 rounded-sm px-8 py-3 font-medium transition-all"
+    },
+    "cards": {
+      "service_card": "bg-white border border-slate-100 p-8 hover:border-emerald-500/30 transition-colors group"
+    },
+    "inputs": {
+      "style": "rounded-sm border-slate-200 focus:ring-emerald-500 focus:border-emerald-500 bg-white"
+    }
+  },
+  "assets": {
+    "logo_url": "https://customer-assets.emergentagent.com/job_7d13ecb0-860d-4911-8000-ed8a9f2063b1/artifacts/05p0ejww_image.png",
+    "images": {
+      "hero_bg": "https://images.unsplash.com/photo-1762279389020-eeeb69c25813?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "about_office": "https://images.unsplash.com/photo-1761735486549-7a6a04e67061?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "meeting_context": "https://images.unsplash.com/photo-1758518726609-c551f858cd5c?crop=entropy&cs=srgb&fm=jpg&q=85"
+    },
+    "icons": {
+      "library": "lucide-react",
+      "socials": ["Instagram", "MessageCircle (WhatsApp)", "Mail (Gmail)"]
+    }
+  },
+  "content_rules": {
+    "placeholders": {
+      "phone": "xxxxx",
+      "email": "xxxxx"
+    },
+    "text": "Use Lorem Ipsum for all body text. Headlines should be specific to Trading/Finance."
+  },
+  "instructions_to_main_agent": [
+    "Implement a sticky navbar with the Logo and 'Get Started' button.",
+    "Ensure the 'About' section uses the inverted dark theme (slate-900 bg) to create a strong visual break.",
+    "Use the 'Merriweather' font for all Headings (h1, h2, h3) to give the 'Traditional/Corporate' feel.",
+    "Use 'Manrope' for body text.",
+    "For the Contact section, display the social icons (Instagram, WhatsApp, Gmail) prominently.",
+    "Do NOT use real phone numbers or emails, use 'xxxxx' as requested.",
+    "Ensure mobile responsiveness: Stack the Bento grid on mobile (grid-cols-1).",
+    "Use the provided logo in the Navbar and Footer.",
+    "Add smooth scrolling to the page (html { scroll-behavior: smooth; })."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy",
+    "Use glass-morphism effects with backdrop filters (12-24px blur)",
+    "You MUST NOT apply universal transition. Eg: transition: all. This results in breaking transforms. Always add transitions for specific interactive elements like button, input excluding transforms",
+    "You MUST NOT center align the app container, ie do not add .App { text-align: center; } in the css file. This disrupts the human natural reading flow of text",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations & color relevant to the app style",
+    "NEVER: use AI assistant Emoji characters like 🤖🧠💭💡🔮🎯📚🎭🎬🎪🎉🎊🎁🎀🎂🍰🎈🎨🎰💰💵💳🏦💎🪙💸🤑📊📈📉💹🔢🏆🥇 etc for icons.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects, and entrance animations. Static = dead.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations: separates good from extraordinary.",
+    "Main agent relies on these image URLs. Missing categories (especially sponsor logos) = main agent will use placeholder text which is FORBIDDEN",
+    "Prioritize using pre-existing components from src/components/ui when applicable",
+    "Create new components that match the style and conventions of existing components when needed",
+    "Examine existing components to understand the project's component patterns before creating new ones",
+    "Components MUST use named exports (export const ComponentName = ...)",
+    "Pages MUST use default exports (export default function PageName() {...})",
+    "Use sonner for toasts",
+    "Sonner component are located in /app/src/components/ui/sonner.tsx"
+  ]
+}
